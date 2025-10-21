@@ -52,7 +52,7 @@ const CTASection = () => {
             </Button>
             
             {/* Novo Botão do Mercado Pago */}
-            <Button
+            {/* <Button
               size="lg"
               className="bg-green-600 hover:bg-green-700 text-white font-bold text-lg px-10 py-7 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 border-0"
               asChild
@@ -66,7 +66,7 @@ const CTASection = () => {
                 <CreditCard className="mr-2 h-5 w-5" />
                 Assinar Agora
               </a>
-            </Button>
+            </Button> */}
 
           </div>
 

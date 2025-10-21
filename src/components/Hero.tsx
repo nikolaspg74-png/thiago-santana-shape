@@ -38,7 +38,7 @@ const Hero = () => {
               </Button>
               
               {/* Novo Botão do Mercado Pago */}
-              <Button
+              {/* <Button
                 size="lg"
                 className="bg-green-600 hover:bg-green-700 text-white font-bold text-lg px-8 py-6 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 border-0"
                 asChild
@@ -52,9 +52,9 @@ const Hero = () => {
                   <CreditCard className="mr-2 h-5 w-5" />
                   Assinar Agora
                 </a>
-              </Button>
+              </Button> */}
 
-              {/* <Button
+              <Button
                 size="lg"
                 variant="outline"
                 className="border-2 border-primary text-primary hover:bg-primary hover:text-primary-foreground font-bold text-lg px-8 py-6 transition-all duration-300 hover:scale-105 bg-background/50 backdrop-blur-sm"
@@ -69,7 +69,7 @@ const Hero = () => {
                   <Instagram className="mr-2 h-5 w-5" />
                   Siga no Instagram
                 </a>
-              </Button> */}
+              </Button>
             </div>
           </div>
 
