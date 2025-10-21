@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { MessageCircle, Mail, Phone } from "lucide-react";
+import { MessageCircle, Mail, Phone, CreditCard } from "lucide-react";
 
 const CTASection = () => {
   return (
@@ -35,6 +35,7 @@ const CTASection = () => {
                 Consultoria Online
               </a>
             </Button>
+            
             <Button
               size="lg"
               variant="outline"
@@ -49,6 +50,24 @@ const CTASection = () => {
                 Enviar Email
               </a>
             </Button>
+            
+            {/* Novo Botão do Mercado Pago */}
+            <Button
+              size="lg"
+              className="bg-green-600 hover:bg-green-700 text-white font-bold text-lg px-10 py-7 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 border-0"
+              asChild
+            >
+              <a
+                href="https://mpago.la/1KEiZkR"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="flex items-center"
+              >
+                <CreditCard className="mr-2 h-5 w-5" />
+                Assinar Agora
+              </a>
+            </Button>
+
           </div>
 
           {/* Contact info */}
@@ -65,7 +84,6 @@ const CTASection = () => {
                 href="mailto:thiago.toguro90@gmail.com?subject=Consulta%20sobre%20Treinamento&body=Olá%20Thiago,%20gostaria%20de%20mais%20informações%20sobre%20seus%20serviços."
                 className="flex items-center"
               >
-
                 <span>thiago.toguro90@gmail.com</span>
               </a>
             </div>

@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Instagram, MessageCircle } from "lucide-react";
+import { Instagram, MessageCircle, CreditCard } from "lucide-react";
 import trainerImage from "@/assets/trainer-1.jpg";
 
 const Hero = () => {
@@ -21,22 +21,40 @@ const Hero = () => {
               Treinos personalizados online com acompanhamento profissional de qualquer lugar. Especialista em hipertrofia e emagrecimento.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-4">
-<Button
-  size="lg"
-  className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold text-lg px-8 py-6 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
-  asChild
->
-  <a
-    href="https://wa.me/5511953437682?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20a%20consultoria%20online."
-    target="_blank"
-    rel="noopener noreferrer"
-    className="flex items-center"
-  >
-    <MessageCircle className="mr-2 h-5 w-5" color="green" />
-    Consultoria online
-  </a>
-</Button>
               <Button
+                size="lg"
+                className="bg-primary hover:bg-primary/90 text-primary-foreground font-bold text-lg px-8 py-6 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105"
+                asChild
+              >
+                <a
+                  href="https://wa.me/5511953437682?text=Olá!%20Gostaria%20de%20mais%20informações%20sobre%20a%20consultoria%20online."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center"
+                >
+                  <MessageCircle className="mr-2 h-5 w-5" color="green" />
+                  Consultoria online
+                </a>
+              </Button>
+              
+              {/* Novo Botão do Mercado Pago */}
+              <Button
+                size="lg"
+                className="bg-green-600 hover:bg-green-700 text-white font-bold text-lg px-8 py-6 shadow-lg hover:shadow-xl transition-all duration-300 hover:scale-105 border-0"
+                asChild
+              >
+                <a
+                  href="https://mpago.la/1KEiZkR"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center"
+                >
+                  <CreditCard className="mr-2 h-5 w-5" />
+                  Assinar Agora
+                </a>
+              </Button>
+
+              {/* <Button
                 size="lg"
                 variant="outline"
                 className="border-2 border-primary text-primary hover:bg-primary hover:text-primary-foreground font-bold text-lg px-8 py-6 transition-all duration-300 hover:scale-105 bg-background/50 backdrop-blur-sm"
@@ -51,7 +69,7 @@ const Hero = () => {
                   <Instagram className="mr-2 h-5 w-5" />
                   Siga no Instagram
                 </a>
-              </Button>
+              </Button> */}
             </div>
           </div>
 
