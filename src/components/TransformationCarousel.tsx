@@ -10,6 +10,12 @@ import transformation2 from "@/assets/transformation-2.jpg";
 import transformation3 from "@/assets/transformation-3.jpg";
 import transformation4 from "@/assets/transformation-4.jpg";
 import transformation5 from "@/assets/transformation-5.jpg";
+import transformation7 from "@/assets/trainer-7.jpeg";
+import transformation8 from "@/assets/trainer-8.jpeg";
+import transformation9 from "@/assets/trainer-9.jpeg";
+import transformation10 from "@/assets/trainer-10.jpeg";
+import transformation11 from "@/assets/trainer-11.jpeg";
+import transformation12 from "@/assets/trainer-12.jpeg";
 
 const TransformationCarousel = () => {
   const transformations = [
@@ -37,6 +43,31 @@ const TransformationCarousel = () => {
       image: transformation5,
       title: "Evolução Constante",
       description: "Acompanhamento personalizado online"
+    },  {
+      image: transformation7,
+      title: "Evolução Constante",
+      description: "Acompanhamento personalizado online"
+    },  {
+      image: transformation8,
+      title: "Evolução Constante",
+      description: "Acompanhamento personalizado online"
+    } , {
+      image: transformation9,
+      title: "Evolução Constante",
+      description: "Acompanhamento personalizado online"
+    } , {
+      image: transformation10,
+      title: "Evolução Constante",
+      description: "Acompanhamento personalizado online"
+    }
+    , {
+      image: transformation11,
+      title: "Evolução Constante",
+      description: "Acompanhamento personalizado online"
+    }, {
+      image: transformation12,
+      title: "Evolução Constante",
+      description: "Acompanhamento personalizado online"
     }
   ];
 
@@ -62,8 +93,8 @@ const TransformationCarousel = () => {
                     <div className="bg-card rounded-2xl overflow-hidden shadow-2xl border border-border">
                       <div className="relative">
                         <div className="w-full h-[400px] md:h-[600px] flex items-center justify-center bg-muted/20">
-                          <img 
-                            src={transformation.image} 
+                          <img
+                            src={transformation.image}
                             alt={transformation.title}
                             className="w-full h-full object-contain"
                           />

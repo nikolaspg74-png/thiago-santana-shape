@@ -4,6 +4,13 @@ import trainer3 from "@/assets/trainer-3.jpg";
 import trainer4 from "@/assets/trainer-4.jpg";
 import trainer5 from "@/assets/trainer-5.jpg";
 import trainer6 from "@/assets/trainer-6.jpg";
+import trainer7 from "@/assets/trainer-7.jpg";
+import trainer8 from "@/assets/trainer-8.jpg";
+import trainer9 from "@/assets/trainer-9.jpg";
+import trainer10 from "@/assets/trainer-10.jpg";
+import trainer11 from "@/assets/trainer-11.jpg";
+import trainer12 from "@/assets/trainer-12.jpg";
+
 
 const TrainerGallery = () => {
   const images = [
